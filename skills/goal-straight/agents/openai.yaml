@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goal Straight"
+  short_description: "Track shared goals and verify fixes across sessions"
+  default_prompt: "Use $goal-straight to recover our goal, review prior attempts, and verify the next fix."
